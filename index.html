@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Doceria Mário Maria · Monte a sua caixa de doces</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ch:#2b1a14;--re:#f7f2ea;--fr:#8e1f3a;--ca:#c98a3b;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Mulish,sans-serif;background:var(--re);color:var(--ch);line-height:1.5}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Rufina,serif;font-weight:700;line-height:1.1}
+.w{max-width:1080px;margin:0 auto;padding:0 var(--m)}
+section{padding:64px 0}
+.dk{background:var(--ch);color:var(--re)}
+.ey{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--ca);margin-bottom:14px}
+.btn{display:inline-block;background:var(--ca);color:var(--ch);font-weight:800;text-decoration:none;padding:15px 22px;border:0;font:800 16px Mulish;cursor:pointer;border-radius:3px}
+.btn.fr{background:var(--fr);color:#fff}
+/* topo */
+.top{padding:0}
+.top .bar{padding:18px var(--m);display:flex;justify-content:space-between;align-items:center;max-width:1080px;margin:0 auto;font-family:Rufina;font-size:18px}
+.top .bar span{font:800 12px Mulish;letter-spacing:.15em;color:var(--ca)}
+.top .ph img{width:100%;aspect-ratio:1/1;object-fit:cover;max-height:560px}
+.top .tx{padding:36px var(--m) 56px;max-width:1080px;margin:0 auto}
+.top h1{font-size:clamp(40px,9vw,84px);margin-bottom:18px}
+.top h1 em{color:var(--ca);font-style:normal}
+.top p{max-width:520px;margin-bottom:26px;opacity:.88}
+.nota{font-size:14px;margin-top:20px;opacity:.75}
+@media(min-width:800px){.top .ph img{aspect-ratio:21/9;max-height:none}}
+/* montador */
+.mont{display:grid;gap:28px}
+.cx{background:#5a3a2a;padding:16px;border-radius:4px;box-shadow:0 14px 30px #0004;max-width:420px;width:100%}
+.grade{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;background:#efe6d6;padding:8px}
+.sl{aspect-ratio:1;border-radius:50%;border:2px dashed #c9b79a;background-size:cover;background-position:center;background-color:#f7f2ea}
+.sl.on{border:0;box-shadow:0 2px 4px #0005}
+.esc{display:grid;gap:10px}
+.it{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:center;background:#fff;padding:10px;border-radius:4px}
+.it .f{width:58px;height:58px;border-radius:50%;background-size:cover;background-position:center}
+.it b{font-family:Rufina;font-size:17px;display:block;line-height:1.2}
+.it small{font-size:13px;opacity:.7}
+.q{display:flex;align-items:center;gap:10px}
+.q button{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--ch);background:none;font-size:20px;cursor:pointer;color:var(--ch)}
+.q span{min-width:18px;text-align:center;font-weight:800}
+.res{margin-top:6px;font-size:14px}
+@media(min-width:800px){.mont{grid-template-columns:420px 1fr;align-items:start}}
+/* vitrine */
+.vit{display:grid;gap:34px}.vit .vi a{color:#f0b765}
+.vi{display:grid;gap:14px;min-width:0}
+.vi img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.vi h3{font-size:26px}
+.vi a{color:var(--fr);font-weight:800;text-decoration:none;border-bottom:2px solid var(--ca);justify-self:start}
+@media(min-width:800px){.vit{grid-template-columns:repeat(3,1fr);gap:28px}}
+/* casa */
+.casa{display:grid;gap:26px}
+.casa img{width:100%;aspect-ratio:7/3;object-fit:cover}
+.casa h2{font-size:clamp(30px,6vw,46px);margin-bottom:14px}
+.sel{font-family:Rufina;font-size:22px;color:var(--ca)}
+/* como */
+ol{list-style:none;padding:0;display:grid;gap:18px;counter-reset:n}
+ol li{counter-increment:n;display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start}
+ol li::before{content:counter(n);font-family:Rufina;font-size:34px;color:var(--ca);line-height:1}
+@media(min-width:800px){ol{grid-template-columns:repeat(3,1fr)}}
+.end{margin-top:36px;padding-top:28px;border-top:1px solid #fff3;display:grid;gap:6px}
+.end a{color:var(--ca)}
+.fx{position:fixed;right:14px;bottom:14px;z-index:9;opacity:0;pointer-events:none;transition:.3s;box-shadow:0 6px 16px #0006}
+.fx.v{opacity:1;pointer-events:auto}
+body{padding-bottom:70px}
+@media(min-width:800px){.fx{display:none}body{padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style><link rel="stylesheet" href="kit.css"><style>.kx,.kx *{box-sizing:border-box}.kx{position:relative;font-family:Mulish, sans-serif;font-size:16px;line-height:1.55;text-align:left;width:100vw;margin:0 0 0 calc(50% - 50vw);max-width:none;grid-column:1/-1}html,body{overflow-x:clip}
+.kx-b{padding:clamp(68px,9vw,128px) clamp(20px,5.00vw,72px);margin:0}@media(min-width:1500px){.kx-b{padding-left:calc(50vw - 648px);padding-right:calc(50vw - 648px)}}
+.kx h2{font-family:Rufina, serif;font-weight:700;font-style:normal;text-transform:none;font-size:clamp(30px,3.19vw,46px);line-height:1.1;margin:0 0 clamp(28px,4vw,52px);padding:0;color:inherit;text-align:left;text-wrap:balance;max-width:none;background:none;border:0}
+.kx p{margin:0;max-width:36em;color:inherit;font-size:inherit;opacity:1;text-align:left}.kx-e{background:rgb(43,26,20);color:rgb(247,242,234)}.kx-m{background:rgb(247,242,234);color:rgb(43,26,20)}.kx-q{background:rgb(247,242,234);color:rgb(43,26,20)}
+.kx-d{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(36px,4vw,60px) 32px}.kx figure{margin:0;padding:18px 0 0;border-top:1px solid currentColor;grid-column:span 2}.kx figure:first-child{grid-column:1/-1}.kx-3 figure{grid-column:span 3}.kx-2 figure{grid-column:1/-1}
+.kx blockquote{margin:0;padding:0;border:0;font-family:inherit;font-size:1.12em;line-height:1.45;color:inherit;font-style:normal;background:none}.kx figure:first-child blockquote{font-size:clamp(25px,3.1vw,44px);line-height:1.22;max-width:24em;text-wrap:balance}.kx figcaption{margin-top:14px;font-size:15px;font-weight:600;color:inherit}
+.kx-m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:start}.kx form{background:#fff;color:rgb(24,20,20);padding:clamp(20px,3vw,40px);display:grid;gap:12px;margin:0;width:100%;max-width:none;border:0;border-radius:0;box-shadow:0 0 0 1px rgb(24 20 20/.2)}
+.kx fieldset{border:0;padding:0;margin:0;min-width:0}.kx legend,.kx .kx-l{font-weight:600;padding:0;font-size:16px;margin:0;display:block;min-height:0;color:inherit}.kx-o{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 6px}
+.kx .kx-o label{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;margin:0;border:1px solid rgb(24,20,20);line-height:1.2;font-size:16px;color:rgb(24,20,20);background:#fff;font-weight:400}.kx .kx-o label:has(:checked){background:rgb(43,26,20);color:rgb(255,255,255);border-color:rgb(43,26,20)}.kx-o label:has(:focus-visible){outline:3px solid;outline-offset:2px}
+.kx input[type=text]{font-family:inherit;border:1px solid rgb(24,20,20);border-radius:0;padding:8px 12px;background:#fff;color:rgb(24,20,20);margin:0}.kx input::placeholder{color:rgb(105,98,98)}.kx [data-msg]{border-left:3px solid rgb(43,26,20);padding-left:14px;min-height:4.7em}
+.kx a.kx-a{display:flex;align-items:center;justify-content:center;min-height:54px;padding:12px 20px;background:rgb(43,26,20);color:rgb(255,255,255);font-weight:600;text-decoration:none;border:0;border-radius:0px;width:100%;text-align:center}
+.kx-q{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(48px,7vw,110px);align-items:start}.kx details{border:0;border-bottom:1px solid currentColor;padding:0;margin:0;background:none}.kx summary{font-weight:600;font-size:1.1em;padding:14px 0;line-height:1.3;color:inherit}.kx details p{padding:0 36px 20px 0}
+.kx table{width:100%;border-collapse:collapse;font-size:inherit;color:inherit}.kx th,.kx td{text-align:left;font-weight:400;padding:12px 0;border:0;border-bottom:1px solid currentColor;background:none;color:inherit}.kx td{text-align:right}.kx .kx-f{opacity:.72}
+@media(max-width:800px){.kx-m,.kx-q,.kx-d{grid-template-columns:minmax(0,1fr)}.kx figure,.kx figure:first-child{grid-column:1/-1}}</style></head><body>
+<header class="top dk">
+<div class="bar">Doceria Mário Maria <span>ARARAQUARA</span></div>
+<div class="ph"><img src="img/a.jpg" alt="Caixa de docinhos de caramelo em forminhas de renda, vista de cima" width="1024" height="1024"></div>
+<div class="tx"><div class="ey">Ateliê de bolo e doces</div>
+<h1>Monte a sua <em>caixa</em> de doces.</h1>
+<p>Escolha os docinhos, veja a caixa se encher e mande o pedido pronto pelo WhatsApp. Nota 4,7 no Google, com 76 avaliações.</p>
+<a class="btn" href="#monte">Montar minha caixa</a></div>
+</header>
+
+<section id="monte"><div class="w">
+<div class="ey">Passo a passo</div><h2 style="font-size:clamp(30px,6vw,46px);margin-bottom:28px">Preencha as cavidades</h2>
+<div class="mont">
+<div><div class="cx"><div class="grade" id="grade"></div></div><p class="res" id="res">Caixa vazia: 0 de 20 docinhos.</p></div>
+<div class="esc" id="esc"></div>
+</div>
+<div style="margin-top:28px"><button class="btn fr" id="env">Pedir esta caixa no WhatsApp</button>
+<p class="nota" style="color:var(--ch)">Valores e quantidades a gente combina na conversa.</p></div>
+</div></section>
+
+<section class="dk"><div class="w">
+<div class="ey">Vitrine</div><h2 style="font-size:clamp(30px,6vw,46px);margin-bottom:32px">Feitos no ateliê</h2>
+<div class="vit" id="vit"></div></div></section>
+
+<section><div class="w casa">
+<img src="img/f5.jpg" alt="Fachada da Doceria Mário Maria, casa de esquina branca" width="1400" height="600">
+<div><div class="sel">M·M</div><h2>Uma casa de esquina, doce de ateliê.</h2>
+<p>Doces e bolos feitos com capricho, cada docinho na sua forminha de renda com a coroa da casa. A fachada branca fica na Vila Furlan, em Araraquara.</p></div>
+</div></section>
+
+<!--kx--><div class="kx"><div class="kx-b kx-e"><h2>Quem já veio conta</h2><div class="kx-d kx-3"><figure data-entra=sobe><blockquote>Doces excelentes. Encomendei pacote festa para o meu casamento e estavam deliciosos.</blockquote><figcaption>Katia E., no Google</figcaption></figure><figure><blockquote>Sou suspeito em falar rsrsrsrsrr pois amo café . Os bolos são incliveis. Um melhor que o outro. Atendimento ótimo</blockquote><figcaption>Chef G., no Google</figcaption></figure><figure><blockquote>Pedi um bolo sabor carioca (trufa, nozes e doce de leite), estava sensacional. Gostei do atendimento e da simpatia. Muito obrigada</blockquote><figcaption>Maria S., no Google</figcaption></figure></div></div><div class="kx-b kx-m"><div><h2>Monte o seu pedido</h2><p>Marque o que você quer. A mensagem se escreve sozinha e você só envia.</p></div><form data-pedido="5516999916970" data-oi="Oi! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que você quer?</legend><div class="kx-o"><label><input type="checkbox" value="docinhos de caramelo" checked>Docinhos de caramelo</label><label><input type="checkbox" value="tortinhas de frutas vermelhas">Tortinhas de frutas vermelhas</label><label><input type="checkbox" value="trufinhas com chantilly e café">Trufinhas com chantilly e café</label><label><input type="checkbox" value="tortinhas de limão">Tortinhas de limão</label><label><input type="checkbox" value="mousse de chocolate no copo">Mousse de chocolate no copo</label></div></fieldset><label class="kx-l" for="kxd">Algum detalhe? (opcional)</label><input id="kxd" type="text" maxlength="160" placeholder="Para sábado, 10 pessoas" autocomplete="off"><p class="kx-l">Sua mensagem</p><p data-msg aria-live="polite">Oi! Vim pelo site e quero fazer um pedido.</p><a class="kx-a" data-btn data-envia href="https://wa.me/5516999916970?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div><div class="kx-b kx-q"><div><h2>Antes de vir</h2><div><details open><summary>Como eu faço um pedido?</summary><p>Escolha o que você quer aqui no site. O WhatsApp abre com a mensagem pronta e você só envia.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, junto com o que tem no dia.</p></details><details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp: a gente responde para o seu endereço.</p></details></div></div></div></div><script>addEventListener("load",function(){var m=document.querySelector(".kx-m"),f=[].filter.call(document.querySelectorAll("a,div"),function(x){return getComputedStyle(x).position=="fixed"&&(/wa\.me/.test(x.href||"")||x.querySelector("a[href*='wa.me']"))});
+if(window.IntersectionObserver)new IntersectionObserver(function(e){f.forEach(function(x){x.style.visibility=e[0].isIntersecting?"hidden":""})}).observe(m)})</script><!--/kx--><section class="dk"><div class="w">
+<div class="ey">Como pedir</div><h2 style="font-size:clamp(30px,6vw,46px);margin-bottom:30px">Três passos</h2>
+<ol><li><div><b>Monte a caixa</b><br>Escolha os sabores aí em cima.</div></li>
+<li><div><b>Mande pelo WhatsApp</b><br>O pedido já vai escrito, é só enviar.</div></li>
+<li><div><b>Combine os detalhes</b><br>Valores, retirada e data a gente acerta na conversa.</div></li></ol>
+<div class="end"><b>Doceria Mário Maria Ateliê de Bolo e Doces</b>
+<span>Av. Djalma da Silva Faria, 47 · Vila Furlan · Araraquara - SP · 14807-011</span>
+<span>WhatsApp: <a href="https://wa.me/5516999916970">(16) 99991-6970</a></span>
+<span><a href="http://www.facebook.com.br/doceriamariomaria">Facebook da doceria</a></span></div>
+</div></section>
+<a class="btn fr fx" id="fx" href="#monte">Montar caixa</a>
+<script>
+var N=20,TEL="5516999916970";
+var P=[{n:"Docinho de caramelo",d:"Com bico de caramelo por cima",i:"f0",p:"center"},
+{n:"Tortinha de frutas vermelhas",d:"Amora e framboesa em copinho de chocolate branco",i:"f2",p:"center"},
+{n:"Trufinha com chantilly e café",d:"Chocolate escuro, chantilly e grão de café",i:"f3",p:"center"},
+{n:"Tortinha de limão",d:"Creme de limão em massa dourada",i:"f4",p:"center"}];
+var q=P.map(function(){return 0}),G=document.getElementById("grade"),E=document.getElementById("esc");
+for(var s=0;s<N;s++){G.insertAdjacentHTML("beforeend",'<div class="sl"></div>')}
+P.forEach(function(p,k){E.insertAdjacentHTML("beforeend",'<div class="it"><div class="f" style="background-image:url(img/'+p.i+'.jpg)"></div><div><b>'+p.n+'</b><small>'+p.d+'</small></div><div class="q"><button aria-label="menos" data-k="'+k+'" data-d="-1">−</button><span id="q'+k+'">0</span><button aria-label="mais" data-k="'+k+'" data-d="1">+</button></div></div>')});
+function tot(){return q.reduce(function(a,b){return a+b},0)}
+function draw(){var sl=G.children,x=0;for(var k=0;k<P.length;k++){document.getElementById("q"+k).textContent=q[k];for(var j=0;j<q[k];j++){var e=sl[x++];e.className="sl on";e.style.backgroundImage="url(img/"+P[k].i+".jpg)";e.style.backgroundSize="260%";e.style.backgroundPosition=["35% 35%","45% 40%","40% 45%","50% 50%"][k]}}
+for(;x<N;x++){sl[x].className="sl";sl[x].style.backgroundImage=""}
+document.getElementById("res").textContent=tot()?"Sua caixa: "+tot()+" de "+N+" docinhos.":"Caixa vazia: 0 de "+N+" docinhos."}
+E.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var k=+b.dataset.k,d=+b.dataset.d;if(d>0&&tot()>=N)return;q[k]=Math.max(0,q[k]+d);draw()});
+document.getElementById("env").onclick=function(){var l=[];q.forEach(function(v,k){if(v)l.push(v+" "+P[k].n)});
+var m=l.length?"Oi! Quero montar uma caixa de doces: "+l.join(", ")+". Pode me passar os valores e como retirar?":"Oi! Quero montar uma caixa de doces. Pode me passar as opções e os valores?";
+location.href="https://wa.me/"+TEL+"?text="+encodeURIComponent(m)};
+var V=[{n:"Docinhos de caramelo",i:"f0"},{n:"Tortinhas de frutas vermelhas",i:"f2"},{n:"Trufinhas com chantilly e café",i:"f3"},{n:"Tortinhas de limão",i:"f4"},{n:"Mousse de chocolate no copo",i:"f1"}];
+V.forEach(function(v){document.getElementById("vit").insertAdjacentHTML("beforeend",'<div class="vi"><img loading="lazy" src="img/'+v.i+'.jpg" alt="'+v.n+'" width="1400" height="1050"><h3>'+v.n+'</h3><a href="https://wa.me/'+TEL+'?text='+encodeURIComponent("Oi! Quero pedir: "+v.n+". Pode me passar os valores?")+'">Pedir este</a></div>')});
+var fx=document.getElementById("fx");addEventListener("scroll",function(){fx.classList.toggle("v",scrollY>500)});
+</script><script src="kit.js" defer></script></body></html>
